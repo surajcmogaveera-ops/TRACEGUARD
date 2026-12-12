@@ -1,0 +1,6 @@
+{
+  "name": "TRACEGUARD",
+  "description": "Autonomous AI Agent Security, Behaviour Monitoring & Causal Attribution Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
